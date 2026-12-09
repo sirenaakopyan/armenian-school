@@ -2,6 +2,7 @@ import React, { useState } from 'react';
 import styled from 'styled-components';
 import { Link } from 'react-router-dom';
 import Navbar from '../../components/Navbar';
+import WhatsAppBanner from '../../components/WhatsAppBanner';
 import Sidebar from '../../components/Sidebar';
 import { faqData } from './faqData';
 
@@ -149,6 +150,7 @@ const FAQPage = () => {
           </QAItem>
         ))}
       </Content>
+      <WhatsAppBanner />
     </PageWrapper>
   );
 };
