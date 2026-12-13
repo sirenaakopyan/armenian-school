@@ -46,7 +46,7 @@ const pageSections = [
   {
     title: 'Financial Support',
     content:
-      'Without broad participation of our community members this project will not be possible. We need approximately 150 families contributing at least $100 monthly. Donate via PayPal. Select Armenian School and Community Center Fund.',
+      'Without broad participation of our community members this project will not be possible. We need approximately 150 families contributing at least $100 monthly. Donate online through the Armenian Heritage Center, with monthly giving.',
     url: '/expansion/donate',
   },
 ];
