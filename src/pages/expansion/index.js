@@ -426,8 +426,11 @@ const ExpansionPage = () => {
           not be possible. Every contribution brings us closer to making the
           Community Center a reality.
         </SectionText>
-        <SectionLink to='/expansion/donate'>
-          Learn how to contribute &rarr;
+        <SectionLink
+          as='a'
+          href='https://armenianheritagecenter.org/donate.html?frequency=monthly&amount=100'
+        >
+          Donate online &rarr;
         </SectionLink>
       </Section>
 
