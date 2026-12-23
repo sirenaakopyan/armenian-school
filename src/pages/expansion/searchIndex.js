@@ -18,7 +18,7 @@ faqData.forEach((item, i) => {
 
 // Update posts
 posts.forEach((post) => {
-  const cleanBody = post.body.replace(/\[IMAGE:[^\]]+\]|\[ROADMAP\]/g, '').replace(/\*\*/g, '');
+  const cleanBody = post.body.replace(/\[IMAGE:[^\]]+\]|\[ROADMAP\]/g, '').replace(/\[SECTION:([^\]]+)\]/g, '$1').replace(/\*\*/g, '');
   entries.push({
     id: `update-${post.id}`,
     type: 'update',

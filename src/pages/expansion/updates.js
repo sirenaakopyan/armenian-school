@@ -157,8 +157,19 @@ const ImageCaption = styled.p`
   margin: 8px 0 24px;
 `;
 
+const SectionHeading = styled.h3`
+  color: #1e2a4a;
+  font-size: 1.25rem;
+  font-weight: 700;
+  line-height: 1.4;
+  font-family: 'Poppins', sans-serif;
+  margin: 12px 0 0;
+  padding-bottom: 10px;
+  border-bottom: 2px solid #c8963e;
+`;
+
 const formatBody = (text) => {
-  return text.split(/(\*\*[^*]+\*\*|\[IMAGE:[^\]]+\]|\[ROADMAP\])/).map((part, i) => {
+  return text.split(/(\*\*[^*]+\*\*|\[IMAGE:[^\]]+\]|\[ROADMAP\]|\[SECTION:[^\]]+\])/).map((part, i) => {
     if (part.startsWith('**') && part.endsWith('**')) {
       return <strong key={i}>{part.slice(2, -2)}</strong>;
     }
@@ -171,6 +182,9 @@ const formatBody = (text) => {
           {caption && <ImageCaption>{caption}</ImageCaption>}
         </React.Fragment>
       );
+    }
+    if (part.startsWith('[SECTION:')) {
+      return <SectionHeading key={i}>{part.slice(9, -1)}</SectionHeading>;
     }
     if (part === '[ROADMAP]') {
       return <ProjectRoadmap key={i} />;

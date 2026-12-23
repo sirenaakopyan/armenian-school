@@ -8,7 +8,8 @@ export const draftPosts = [
     title: 'Update on Community Center and School Project',
     excerpt:
       'The Community Center and School project has been progressing throughout 2026, and we are entering 2027 with clear plans for the next steps.',
-    body: `**What was achieved in 2026**
+    body: `[SECTION:Construction Updates]
+**What was achieved in 2026**
 
 1. Location of the Community Center and School has been finalized: West of the Church.
 2. Conceptual Design of the building has been produced.
@@ -34,6 +35,9 @@ Below is the high-level Roadmap outlining the main stages and approximate expect
     d. Right-of-way / arterial frontage improvements (curb, gutter, sidewalk, bike lane)
 
 4. Apply for and obtain the Commercial Building Permit. It covers everything **inside the building footprint**—structural engineering, architectural life-safety, ADA accessibility, energy code compliance, and commercial kitchen layout.
+
+[SECTION:Fundraising Updates]
+
 
 **The Armenian School Expansion Committee**
 Redmond, Washington`,
