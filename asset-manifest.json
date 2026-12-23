@@ -1,14 +1,14 @@
 {
   "files": {
     "main.css": "/static/css/main.7dbc08cf.chunk.css",
-    "main.js": "/static/js/main.0350fd54.chunk.js",
-    "main.js.map": "/static/js/main.0350fd54.chunk.js.map",
+    "main.js": "/static/js/main.151272d1.chunk.js",
+    "main.js.map": "/static/js/main.151272d1.chunk.js.map",
     "runtime~main.js": "/static/js/runtime~main.a8a9905a.js",
     "runtime~main.js.map": "/static/js/runtime~main.a8a9905a.js.map",
     "static/js/2.e221405b.chunk.js": "/static/js/2.e221405b.chunk.js",
     "static/js/2.e221405b.chunk.js.map": "/static/js/2.e221405b.chunk.js.map",
     "index.html": "/index.html",
-    "precache-manifest.73c043c8d1b97a11ff7803a6245e6b87.js": "/precache-manifest.73c043c8d1b97a11ff7803a6245e6b87.js",
+    "precache-manifest.0e765bf54876c33f65b07871f282eae7.js": "/precache-manifest.0e765bf54876c33f65b07871f282eae7.js",
     "service-worker.js": "/service-worker.js",
     "static/css/main.7dbc08cf.chunk.css.map": "/static/css/main.7dbc08cf.chunk.css.map",
     "static/media/intro_vid.mp4": "/static/media/intro_vid.867c2f2d.mp4"
