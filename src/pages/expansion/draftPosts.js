@@ -34,12 +34,17 @@ Below is the high-level Roadmap outlining the main stages and approximate expect
     c. On-site and off-site utilities (water mains, sanitary side sewer)
     d. Right-of-way / arterial frontage improvements (curb, gutter, sidewalk, bike lane)
 
-4. Apply for and obtain the Commercial Building Permit. It covers everything **inside the building footprint**—structural engineering, architectural life-safety, ADA accessibility, energy code compliance, and commercial kitchen layout.
+4. Apply for and obtain the Commercial Building Permit. It covers everything inside the building footprint—structural engineering, architectural life-safety, ADA accessibility, energy code compliance, and commercial kitchen layout.
 [/SECTION]
 [SECTION:Fundraising Updates]
 
 [/SECTION]
-**The Armenian School Expansion Committee**
+**How You Can Contribute**
+
+• Volunteer your time, skills, or professional services: [LINK:Learn how to volunteer →|/expansion/volunteer]
+• Support the project financially: [LINK:Donate online →|https://armenianheritagecenter.org/donate.html?frequency=monthly&amount=100]
+
+**The Armenian Community Center and School Construction Committee**
 Redmond, Washington`,
   },
 ];

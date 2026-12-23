@@ -18,7 +18,7 @@ faqData.forEach((item, i) => {
 
 // Update posts
 posts.forEach((post) => {
-  const cleanBody = post.body.replace(/\[IMAGE:[^\]]+\]|\[ROADMAP\]|\[\/SECTION\]/g, '').replace(/\[SECTION:([^\]]+)\]/g, '$1').replace(/\*\*/g, '');
+  const cleanBody = post.body.replace(/\[IMAGE:[^\]]+\]|\[ROADMAP\]|\[\/SECTION\]/g, '').replace(/\[LINK:([^|\]]+)\|[^\]]+\]/g, '$1').replace(/\[SECTION:([^\]]+)\]/g, '$1').replace(/\*\*/g, '');
   entries.push({
     id: `update-${post.id}`,
     type: 'update',
@@ -40,7 +40,7 @@ const pageSections = [
   {
     title: 'Volunteer Opportunities',
     content:
-      'We are striving to minimize the cost of construction by leveraging volunteer help. Community members have pledged HVAC heating cooling system and General Contractor services. Volunteer your time skills or professional services.',
+      'We are striving to minimize the cost of construction by leveraging volunteer help. Community members have pledged HVAC heating cooling system and General Contractor services. Volunteer your time skills or professional services. We are currently looking for a Surveyor, a GeoTech specialist, an Arborist, and a Civil Engineer.',
     url: '/expansion/volunteer',
   },
   {

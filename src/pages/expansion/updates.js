@@ -124,6 +124,16 @@ const PostBody = styled.div`
     color: #1e2a4a;
     font-weight: 600;
   }
+
+  a {
+    color: #c8963e;
+    font-weight: 600;
+    text-decoration: none;
+
+    &:hover {
+      text-decoration: underline;
+    }
+  }
 `;
 
 const ToggleButton = styled.button`
@@ -197,7 +207,7 @@ const SectionToggle = styled.button`
 `;
 
 const formatBody = (text) => {
-  return text.split(/(\*\*[^*]+\*\*|\[IMAGE:[^\]]+\]|\[ROADMAP\])/).map((part, i) => {
+  return text.split(/(\*\*[^*]+\*\*|\[IMAGE:[^\]]+\]|\[ROADMAP\]|\[LINK:[^\]]+\])/).map((part, i) => {
     if (part.startsWith('**') && part.endsWith('**')) {
       return <strong key={i}>{part.slice(2, -2)}</strong>;
     }
@@ -209,6 +219,14 @@ const formatBody = (text) => {
           <PostImage src={src} alt={alt || ''} />
           {caption && <ImageCaption>{caption}</ImageCaption>}
         </React.Fragment>
+      );
+    }
+    if (part.startsWith('[LINK:')) {
+      const [label, url] = part.slice(6, -1).split('|');
+      return url.startsWith('/') ? (
+        <Link key={i} to={url}>{label}</Link>
+      ) : (
+        <a key={i} href={url}>{label}</a>
       );
     }
     if (part === '[ROADMAP]') {

@@ -192,7 +192,7 @@ const ProjectRoadmap = () => {
             <Stage status='done'>Community Alignment</Stage>
             <Stage status='done'>Form a Construction Committee</Stage>
             <Parallel>
-              <Stage status='done'>Preliminary Design and City Administrative Approval</Stage>
+              <Stage status='done'>Preliminary Design and City Pre-Application Review</Stage>
               <Stage status='done'>Form a Fundraising Committee</Stage>
             </Parallel>
           </Stages>

@@ -175,6 +175,14 @@ const VolunteerPage = () => {
         </Intro>
 
         <Highlight>
+          <HighlightTitle>Specialists Needed</HighlightTitle>
+          <HighlightText>
+            We are currently looking for a Surveyor, a GeoTech specialist, an
+            Arborist, and a Civil Engineer.
+          </HighlightText>
+        </Highlight>
+
+        <Highlight>
           <HighlightTitle>Community Members Have Already Pledged</HighlightTitle>
           <HighlightText>
             Several community members have pledged their professional services,
