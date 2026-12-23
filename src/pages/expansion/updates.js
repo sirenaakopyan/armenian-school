@@ -4,6 +4,7 @@ import { Link } from 'react-router-dom';
 import Navbar from '../../components/Navbar';
 import WhatsAppBanner from '../../components/WhatsAppBanner';
 import Sidebar from '../../components/Sidebar';
+import ProjectRoadmap from '../../components/ProjectRoadmap';
 import { posts } from './posts';
 
 const PageWrapper = styled.div`
@@ -157,7 +158,7 @@ const ImageCaption = styled.p`
 `;
 
 const formatBody = (text) => {
-  return text.split(/(\*\*[^*]+\*\*|\[IMAGE:[^\]]+\])/).map((part, i) => {
+  return text.split(/(\*\*[^*]+\*\*|\[IMAGE:[^\]]+\]|\[ROADMAP\])/).map((part, i) => {
     if (part.startsWith('**') && part.endsWith('**')) {
       return <strong key={i}>{part.slice(2, -2)}</strong>;
     }
@@ -170,6 +171,9 @@ const formatBody = (text) => {
           {caption && <ImageCaption>{caption}</ImageCaption>}
         </React.Fragment>
       );
+    }
+    if (part === '[ROADMAP]') {
+      return <ProjectRoadmap key={i} />;
     }
     return part;
   });
@@ -191,7 +195,7 @@ const PostEntry = ({ post }) => {
   );
 };
 
-const UpdatesPage = () => {
+const UpdatesPage = ({ items = posts }) => {
   const [isOpen, setIsOpen] = useState(false);
   const toggleHandler = () => setIsOpen(!isOpen);
 
@@ -212,7 +216,7 @@ const UpdatesPage = () => {
           src='/images/church_and_building_street_view.png'
           alt='Armenian Church and Community Center street view'
         />
-        {posts.map((post) => (
+        {items.map((post) => (
           <PostEntry key={post.id} post={post} />
         ))}
       </Feed>
