@@ -17,7 +17,7 @@ export const draftPosts = [
 4. All the above have been socialized with the Seattle Armenian community at large and School Teachers, and approved by the Construction Committee.
 5. Pre-application meeting with the City of Redmond confirmed feasibility of the plans.
 [IMAGE:/images/update1-img2-new.png|Aerial rendering of the Community Center west of the Church, with parking|Conceptual rendering — the Community Center, west of the Church]
-[IMAGE:/images/update2-siteplan.png|Conceptual site plan showing the Community Center building west of the Church and the surrounding parking|Conceptual Site Plan, April 2026]
+[IMAGE:/images/siteplan-october-2026.png|Conceptual site plan showing the Community Center building west of the Church and the surrounding parking|Conceptual Site Plan, October 2026]
 **What does the roadmap look like?**
 
 Below is the high-level Roadmap outlining the main stages and approximate expected duration of the project.
