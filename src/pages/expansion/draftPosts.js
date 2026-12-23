@@ -8,9 +8,7 @@ export const draftPosts = [
     title: 'Update on Community Center and School Project',
     excerpt:
       'The Community Center and School project has been progressing throughout 2026, and we are entering 2027 with clear plans for the next steps.',
-    body: `Dear Members of Our Community,
-
-**What was achieved in 2026**
+    body: `**What was achieved in 2026**
 
 1. Location of the Community Center and School has been finalized: West of the Church.
 2. Conceptual Design of the building has been produced.
