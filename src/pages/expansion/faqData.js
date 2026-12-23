@@ -2,7 +2,7 @@ export const faqData = [
   {
     question: 'Where do we plan on building the Community Center and School?',
     answer: 'West of the Church, as shown on the site plan below.',
-    image: '/images/siteplan-october-2026.png',
+    image: '/images/siteplan-october-2026-v2.png',
     imageAlt: 'Site plan showing the Community Center location west of the Church',
     imageCaption: 'Site Plan — Community Center and School, October 2026',
   },
