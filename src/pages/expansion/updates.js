@@ -158,18 +158,46 @@ const ImageCaption = styled.p`
 `;
 
 const SectionHeading = styled.h3`
+  margin: 12px 0 0;
+  white-space: normal;
+`;
+
+const SectionToggle = styled.button`
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  background: none;
+  border: none;
+  border-bottom: 2px solid #c8963e;
+  padding: 0 4px 10px 0;
   color: #1e2a4a;
   font-size: 1.25rem;
   font-weight: 700;
   line-height: 1.4;
   font-family: 'Poppins', sans-serif;
-  margin: 12px 0 0;
-  padding-bottom: 10px;
-  border-bottom: 2px solid #c8963e;
+  text-align: left;
+  cursor: pointer;
+
+  &::after {
+    content: '';
+    flex-shrink: 0;
+    width: 9px;
+    height: 9px;
+    margin: 0 6px 0 16px;
+    border: solid #c8963e;
+    border-width: 0 2.5px 2.5px 0;
+    transform: ${({ isOpen }) => (isOpen ? 'translateY(3px) rotate(225deg)' : 'translateY(-2px) rotate(45deg)')};
+    transition: transform 0.2s ease-in-out;
+  }
+
+  &:hover {
+    color: #c8963e;
+  }
 `;
 
 const formatBody = (text) => {
-  return text.split(/(\*\*[^*]+\*\*|\[IMAGE:[^\]]+\]|\[ROADMAP\]|\[SECTION:[^\]]+\])/).map((part, i) => {
+  return text.split(/(\*\*[^*]+\*\*|\[IMAGE:[^\]]+\]|\[ROADMAP\])/).map((part, i) => {
     if (part.startsWith('**') && part.endsWith('**')) {
       return <strong key={i}>{part.slice(2, -2)}</strong>;
     }
@@ -183,13 +211,40 @@ const formatBody = (text) => {
         </React.Fragment>
       );
     }
-    if (part.startsWith('[SECTION:')) {
-      return <SectionHeading key={i}>{part.slice(9, -1)}</SectionHeading>;
-    }
     if (part === '[ROADMAP]') {
       return <ProjectRoadmap key={i} />;
     }
     return part;
+  });
+};
+
+const PostSection = ({ title, children }) => {
+  const [isOpen, setIsOpen] = useState(true);
+
+  return (
+    <>
+      <SectionHeading>
+        <SectionToggle type='button' isOpen={isOpen} aria-expanded={isOpen} onClick={() => setIsOpen(!isOpen)}>
+          {title}
+        </SectionToggle>
+      </SectionHeading>
+      <div hidden={!isOpen}>{children}</div>
+    </>
+  );
+};
+
+// Splits out [SECTION:Title]...[/SECTION] blocks, which render as collapsible sections.
+const renderBody = (text) => {
+  return text.split(/(\[SECTION:[^\]]+\][\s\S]*?\[\/SECTION\])/).map((part, i) => {
+    const match = part.match(/^\[SECTION:([^\]]+)\]([\s\S]*)\[\/SECTION\]$/);
+    if (match) {
+      return (
+        <PostSection key={i} title={match[1]}>
+          {formatBody(match[2])}
+        </PostSection>
+      );
+    }
+    return <React.Fragment key={i}>{formatBody(part)}</React.Fragment>;
   });
 };
 
@@ -201,7 +256,7 @@ const PostEntry = ({ post }) => {
       <PostDate>{post.date}</PostDate>
       <PostTitle>{post.title}</PostTitle>
       <PostExcerpt>{post.excerpt}</PostExcerpt>
-      {expanded && <PostBody>{formatBody(post.body)}</PostBody>}
+      {expanded && <PostBody>{renderBody(post.body)}</PostBody>}
       <ToggleButton onClick={() => setExpanded(!expanded)} style={{ marginTop: expanded ? '24px' : '0' }}>
         {expanded ? 'Show less' : 'Read full update'}
       </ToggleButton>

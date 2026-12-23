@@ -35,10 +35,10 @@ Below is the high-level Roadmap outlining the main stages and approximate expect
     d. Right-of-way / arterial frontage improvements (curb, gutter, sidewalk, bike lane)
 
 4. Apply for and obtain the Commercial Building Permit. It covers everything **inside the building footprint**—structural engineering, architectural life-safety, ADA accessibility, energy code compliance, and commercial kitchen layout.
-
+[/SECTION]
 [SECTION:Fundraising Updates]
 
-
+[/SECTION]
 **The Armenian School Expansion Committee**
 Redmond, Washington`,
   },
