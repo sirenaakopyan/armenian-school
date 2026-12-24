@@ -53,7 +53,7 @@ Below is the high-level Roadmap outlining the main stages and approximate expect
 • Launch door-to-door family outreach campaign.
 • Pursue grants — consulting engagement to identify and apply for grant opportunities.
 [/SECTION]
-**How You Can Contribute**
+**Quick Reminder: Ways to Contribute**
 
 • Volunteer your time, skills, or professional services: [LINK:Learn how to volunteer →|/expansion/volunteer]
 • Support the project financially: [LINK:Donate online →|https://armenianheritagecenter.org/donate.html?frequency=monthly&amount=100]
