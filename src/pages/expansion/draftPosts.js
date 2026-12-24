@@ -59,6 +59,9 @@ Below is the high-level Roadmap outlining the main stages and approximate expect
 • Support the project financially: [LINK:Donate online →|https://armenianheritagecenter.org/donate.html?frequency=monthly&amount=100]
 
 **The Armenian Community Center and School Construction Committee**
-Redmond, Washington`,
+Redmond, Washington
+
+**Merry Christmas and Happy New Year!**
+**Շնորհավոր Նոր Տարի և Սուրբ Ծնունդ!**`,
   },
 ];
