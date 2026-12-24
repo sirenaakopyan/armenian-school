@@ -1,6 +1,6 @@
-import React, { useState } from 'react';
+import React, { useEffect, useRef, useState } from 'react';
 import styled from 'styled-components';
-import { Link } from 'react-router-dom';
+import { Link, useLocation } from 'react-router-dom';
 import Navbar from '../../components/Navbar';
 import WhatsAppBanner from '../../components/WhatsAppBanner';
 import Sidebar from '../../components/Sidebar';
@@ -70,6 +70,7 @@ const HeroImage = styled.img`
 `;
 
 const PostCard = styled.article`
+  scroll-margin-top: 104px;
   background: #fff;
   border-radius: 16px;
   padding: 40px 36px;
@@ -271,11 +272,27 @@ const renderBody = (text) => {
   });
 };
 
-const PostEntry = ({ post }) => {
-  const [expanded, setExpanded] = useState(false);
+// A post opens and scrolls into view when the URL hash matches its slug,
+// e.g. /expansion/updates#may-2026
+const PostEntry = ({ post, isLinked, heroLoaded }) => {
+  const [expanded, setExpanded] = useState(isLinked);
+  const cardRef = useRef(null);
+
+  useEffect(() => {
+    if (isLinked) {
+      setExpanded(true);
+    }
+  }, [isLinked]);
+
+  // Runs again once the hero image has loaded, because it pushes the posts down.
+  useEffect(() => {
+    if (isLinked && cardRef.current) {
+      cardRef.current.scrollIntoView();
+    }
+  }, [isLinked, heroLoaded]);
 
   return (
-    <PostCard>
+    <PostCard id={post.slug} ref={cardRef}>
       <PostDate>{post.date}</PostDate>
       <PostTitle>{post.title}</PostTitle>
       <PostExcerpt>{post.excerpt}</PostExcerpt>
@@ -289,6 +306,8 @@ const PostEntry = ({ post }) => {
 
 const UpdatesPage = ({ items = posts }) => {
   const [isOpen, setIsOpen] = useState(false);
+  const [heroLoaded, setHeroLoaded] = useState(false);
+  const linkedSlug = useLocation().hash.slice(1).toLowerCase();
   const toggleHandler = () => setIsOpen(!isOpen);
 
   return (
@@ -307,9 +326,15 @@ const UpdatesPage = ({ items = posts }) => {
         <HeroImage
           src='/images/church_and_building_street_view.png'
           alt='Armenian Church and Community Center street view'
+          onLoad={() => setHeroLoaded(true)}
         />
         {items.map((post) => (
-          <PostEntry key={post.id} post={post} />
+          <PostEntry
+            key={post.id}
+            post={post}
+            isLinked={post.slug === linkedSlug}
+            heroLoaded={heroLoaded}
+          />
         ))}
       </Feed>
       <WhatsAppBanner />

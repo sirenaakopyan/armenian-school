@@ -4,6 +4,7 @@
 export const draftPosts = [
   {
     id: 2,
+    slug: 'december-2026',
     date: 'December 2026',
     title: 'Update on Community Center and School Project',
     excerpt:

@@ -1,6 +1,7 @@
 export const posts = [
   {
     id: 1,
+    slug: 'may-2026',
     date: 'May 2026',
     title: 'We Are Building Something Lasting',
     excerpt:
