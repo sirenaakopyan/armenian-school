@@ -5,6 +5,7 @@ import Navbar from '../../components/Navbar';
 import WhatsAppBanner from '../../components/WhatsAppBanner';
 import Sidebar from '../../components/Sidebar';
 import ProjectRoadmap from '../../components/ProjectRoadmap';
+import SeatProgress from '../../components/SeatProgress';
 import { posts } from './posts';
 
 const PageWrapper = styled.div`
@@ -207,7 +208,7 @@ const SectionToggle = styled.button`
 `;
 
 const formatBody = (text) => {
-  return text.split(/(\*\*[^*]+\*\*|\[IMAGE:[^\]]+\]|\[ROADMAP\]|\[LINK:[^\]]+\])/).map((part, i) => {
+  return text.split(/(\*\*[^*]+\*\*|\[IMAGE:[^\]]+\]|\[ROADMAP\]|\[SEATS:\d+\|\d+\]|\[LINK:[^\]]+\])/).map((part, i) => {
     if (part.startsWith('**') && part.endsWith('**')) {
       return <strong key={i}>{part.slice(2, -2)}</strong>;
     }
@@ -228,6 +229,10 @@ const formatBody = (text) => {
       ) : (
         <a key={i} href={url}>{label}</a>
       );
+    }
+    if (part.startsWith('[SEATS:')) {
+      const [filled, total] = part.slice(7, -1).split('|').map(Number);
+      return <SeatProgress key={i} filled={filled} total={total} />;
     }
     if (part === '[ROADMAP]') {
       return <ProjectRoadmap key={i} />;

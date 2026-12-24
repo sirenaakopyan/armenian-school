@@ -37,7 +37,21 @@ Below is the high-level Roadmap outlining the main stages and approximate expect
 4. Apply for and obtain the Commercial Building Permit. It covers everything inside the building footprint—structural engineering, architectural life-safety, ADA accessibility, energy code compliance, and commercial kitchen layout.
 [/SECTION]
 [SECTION:Fundraising Updates]
+**What was achieved in 2026**
 
+• Established separate legal entity and dedicated bank account for Community Center fundraising, with 6 giving channels live: card, ACH, PayPal, Stripe, Zelle, and Benevity (employer matching).
+• Launched fundraising website: [LINK:armenianheritagecenter.org|https://armenianheritagecenter.org]
+• Campaign vision: fill the 250-seat hall seat by seat — 250 families donating $100/month for 3 years, every seat held by a founding family.
+• Early traction: 27 families committed (10.8% of goal) — 6 already donating through the new entity, 21 additional families signed pledge forms.
+[SEATS:27|250]• Launched awareness campaign: published 2 long-form Penir Papasi videos — with project architect Arthur Adamov and Fundraising Committee member Vahe Ghazarov — plus 9 Shorts/Reels, generating over 6,400 views across YouTube and Facebook to date, with additional distribution in Armenian community groups.
+• Presented the fundraising campaign at the sold-out Christmas event and at church services.
+
+**Coming up next**
+
+• 20+ additional video campaigns planned.
+• Engage 40+ identified Armenian celebrities/artists who have visited Seattle for short support videos.
+• Launch door-to-door family outreach campaign.
+• Pursue grants — consulting engagement to identify and apply for grant opportunities.
 [/SECTION]
 **How You Can Contribute**
 
